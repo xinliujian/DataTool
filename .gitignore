@@ -1,0 +1,36 @@
+# Python缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# 构建与分发产物
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE与系统文件
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# 测试与临时数据
+test_input/
+test_output*
+*.xlsx
+*.xls
+*.csv
+.coverage
+
+# 日志与临时文件
+*.log
+tmp/
+
+# 其他临时文件
+keywords.txt
